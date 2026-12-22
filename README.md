@@ -33,7 +33,7 @@ Yaw Darko sold GHS 50000.00
 Abena Sarpong is on a fixed amount
 ```
 
-### In your README
+### In my README
 
 **Compile-time polymorphism**
 
